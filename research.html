@@ -27,21 +27,20 @@
       </div>
       <p class="sub">Oden Institute, UT Austin · with Dr. Chandrajit Bajaj</p>
       <p>
-        Many control problems involve physical systems with known structure, such as energy and conservation
-        laws, that are also driven by noise. I study how to build controllers, both model-based and learned,
-        that keep that structure instead of discarding it.
+        I study how using the energy and dynamics of a physical system can improve learned controllers
+        under stochastic forcing.
       </p>
       <ul>
-        <li><strong>Neural IDA-PBC for stochastic systems</strong> <em>(current focus)</em><strong>.</strong>
-          Extending robust <a href="https://arxiv.org/abs/2409.16008">Neural IDA-PBC</a> from deterministic to
-          stochastic port-Hamiltonian systems, using generator-based Lyapunov conditions to account for both the
-          noise and the neural network's approximation error.</li>
+        <li><strong>Neural IDA-PBC for stochastic systems (current focus).</strong>
+          I'm extending neural energy-shaping control to stochastic port-Hamiltonian systems and investigating
+          whether the Itô generator of the shaped energy can bound exit times and finite-horizon failure
+          probabilities while accounting for diffusion and matching-equation error.</li>
         <li><strong>Stochastic port-Hamiltonian benchmarks.</strong> Windy pendulum, cart-pole, and acrobot
           environments written in (q, p) coordinates with state-dependent wind noise and a stochastic Heun
           integrator for the Stratonovich solution.</li>
         <li><strong>Learned vs. physics-based control.</strong> A controlled comparison of PHAST's
-          Energy–Casimir controller against continuous-time RL (CT-SAC, CT-TD3) under the same partial
-          observations and an explicit information budget.</li>
+          Energy–Casimir controller against CT-SAC under matched partial observations, examining
+          how the controllers respond to wind conditions outside the training distribution.</li>
         <li><strong>Structure-preserving continuous-time RL.</strong> Recasting RL in stochastic environments
           as stochastic optimal control, and developing an RL algorithm that respects the underlying
           Hamiltonian structure.</li>
@@ -81,9 +80,10 @@
       </div>
       <p class="sub">Center for Particles and Fields, UT Austin · with Dr. Karol Lang</p>
       <p>
-        I benchmarked machine-learning models for reconstructing electron energies and helped validate the
-        MLP energy regressor that is now part of NOvASoft. I also designed a dataset-flattening scheme to
-        keep training from being biased toward peaks in the energy spectrum.
+        Electrons lose energy through bremsstrahlung before they reach the detector. I benchmarked regression
+        models for reconstructing their energies and helped select and validate a multilayer perceptron
+        now integrated into NOvASoft. I also developed an initial method to balance the training data
+        across discrete beam momentum settings.
       </p>
     </div>
 
