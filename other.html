@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Other · Liam Earthman</title>
   <meta name="description" content="Photography and interests outside research.">
-  <link rel="stylesheet" href="assets/style.css?v=light-3">
+  <link rel="stylesheet" href="assets/style.css?v=photos-1">
 </head>
 <body>
 
@@ -24,7 +24,41 @@
 <main>
   <section>
     <h2>Photography</h2>
-    <p>I'll share a selection of my photographs here.</p>
+    <!-- PHOTO CAPTIONS: edit the text between <figcaption> and </figcaption>
+         below each photo. The alt text describes the image for screen readers. -->
+    <div class="gallery">
+      <figure>
+        <a href="assets/img/IMG_5216.jpg">
+          <img src="assets/img/IMG_5216.jpg" width="2305" height="1537"
+               alt="A rocky stream below a canyon wall streaked with golden light">
+        </a>
+        <figcaption>Light on the canyon wall</figcaption>
+      </figure>
+
+      <figure>
+        <a href="assets/img/IMG_5261.jpg">
+          <img src="assets/img/IMG_5261.jpg" width="2305" height="1537"
+               alt="The canyon and a lone boulder reflected in still water">
+        </a>
+        <figcaption>Reflections in still water</figcaption>
+      </figure>
+
+      <figure>
+        <a href="assets/img/IMG_6770.jpg">
+          <img class="campsite" src="assets/img/IMG_6770.jpg" width="1020" height="2207"
+               alt="An orange tent beneath a starry sky beside the cliffs">
+        </a>
+        <figcaption>Camp under the stars</figcaption>
+      </figure>
+
+      <figure class="portrait">
+        <a href="assets/img/IMG_9237.jpg">
+          <img src="assets/img/IMG_9237.jpg" width="1536" height="2304"
+               alt="Dark canyon walls framing sunlit red cliffs above a bend in the river">
+        </a>
+        <figcaption>Red cliffs around the bend</figcaption>
+      </figure>
+    </div>
   </section>
   <section>
     <h2>Outside research</h2>
@@ -32,9 +66,34 @@
   </section>
 </main>
 
+<dialog id="viewer" aria-labelledby="photo-caption">
+  <form method="dialog"><button autofocus>Close ×</button></form>
+  <figure>
+    <figcaption id="photo-caption"></figcaption>
+  </figure>
+</dialog>
+
 <footer>
   © 2026 Liam Earthman
 </footer>
+
+<script>
+  const viewer = document.getElementById('viewer');
+  const caption = document.getElementById('photo-caption');
+  document.querySelectorAll('.gallery a').forEach(link => {
+    link.addEventListener('click', event => {
+      if (!viewer.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      viewer.querySelector('img')?.remove();
+      caption.before(link.querySelector('img').cloneNode());
+      caption.textContent = link.nextElementSibling.textContent;
+      viewer.showModal();
+    });
+  });
+  viewer.addEventListener('click', event => {
+    if (event.target === viewer || event.target.tagName === 'IMG') viewer.close();
+  });
+</script>
 
 </body>
 </html>
