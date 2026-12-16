@@ -193,3 +193,21 @@ nav.pages [aria-current="page"] {
   text-decoration-color: currentColor;
   text-underline-offset: 0.35em;
 }
+
+/* A light reading surface, with typography shared across all three pages. */
+:root {
+  --bg: #fff;
+  --fg: #252525;
+  --muted: #565b60;
+  --rule: #dedede;
+  --max: 48rem;
+}
+body { font-family: "Avenir Next", Avenir, "Helvetica Neue", sans-serif; }
+header.site h1 { font-weight: 500; }
+h2 {
+  color: var(--fg);
+  font-weight: 500;
+  padding-bottom: 0.45rem;
+  border-bottom: 1px solid var(--rule);
+}
+ul.interests li { padding-left: 0; border-left: 0; }
