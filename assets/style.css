@@ -55,11 +55,10 @@ a:hover { text-decoration: underline; text-underline-offset: 2px; }
 
 section { padding: 1.75rem 0 0.5rem; }
 h2 {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  font-size: 0.8rem;
+  font-family: inherit;
+  font-size: 1.4rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: -0.015em;
   color: var(--muted);
   margin: 0 0 1rem;
 }
@@ -144,12 +143,12 @@ figcaption {
   .figrow { grid-template-columns: 1fr; }
 }
 
-/* Page nav (Home / CV) */
+/* Site navigation */
 nav.pages {
   display: flex; gap: 1.1rem;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 0.85rem;
-  margin-bottom: 1.6rem;
+  margin: 0;
 }
 nav.pages a { color: var(--muted); }
 nav.pages a[aria-current="page"] { color: var(--fg); font-weight: 600; }
@@ -178,3 +177,20 @@ ul.interests li {
 }
 .entry > p { margin: 0.3rem 0 0.5rem; }
 .entry .plinks { margin-top: 0.6rem; }
+
+.masthead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.65rem 2rem;
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.85rem;
+  margin-bottom: 2.5rem;
+}
+.name { color: var(--fg); font-weight: 600; }
+nav.pages [aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 0.35em;
+}
