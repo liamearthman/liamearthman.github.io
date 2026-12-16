@@ -3,7 +3,6 @@
   --fg: #1d1d1f;
   --muted: #5f6368;
   --rule: #e4e1dc;
-  --accent: #b5532a; /* burnt orange, a nod to UT */
   --max: 46rem;
 }
 @media (prefers-color-scheme: dark) {
@@ -12,7 +11,6 @@
     --fg: #e8e6e3;
     --muted: #9aa0a6;
     --rule: #2c2c2c;
-    --accent: #e08a5e;
   }
 }
 
@@ -50,7 +48,8 @@ nav.links {
   font-size: 0.85rem;
 }
 
-a { color: var(--accent); text-decoration: none; }
+a { color: var(--fg); text-decoration: underline; text-underline-offset: 0.18em; }
+.masthead a { text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 2px; }
 
 section { padding: 1.75rem 0 0.5rem; }
@@ -168,7 +167,7 @@ nav.pages a[aria-current="page"] { color: var(--fg); font-weight: 600; }
 ul.interests { list-style: none; margin: 0; padding: 0; }
 ul.interests li {
   padding: 0.35rem 0 0.35rem 0.8rem;
-  border-left: 2px solid var(--accent);
+  border-left: 2px solid var(--rule);
   margin-bottom: 0.5rem;
   line-height: 1.35;
 }
@@ -191,6 +190,6 @@ ul.interests li {
 .name { color: var(--fg); font-weight: 600; }
 nav.pages [aria-current="page"] {
   text-decoration: underline;
-  text-decoration-color: var(--accent);
+  text-decoration-color: currentColor;
   text-underline-offset: 0.35em;
 }
