@@ -45,12 +45,11 @@
           I'm extending neural energy-shaping control to stochastic port-Hamiltonian systems and investigating
           whether the Itô generator of the shaped energy can bound exit times and finite-horizon failure
           probabilities while accounting for diffusion and matching-equation error.</li>
-        <li><strong>Stochastic port-Hamiltonian benchmarks.</strong> Windy pendulum, cart-pole, and acrobot
-          environments written in (q, p) coordinates with state-dependent wind noise and a stochastic Heun
-          integrator for the Stratonovich solution.</li>
-        <li><strong>Learned vs. physics-based control.</strong> A controlled comparison of PHAST's
-          Energy–Casimir controller against CT-SAC under matched partial observations, examining
-          how the controllers respond to wind conditions outside the training distribution.</li>
+        <li><strong>Stochastic control benchmarks.</strong> We developed port-Hamiltonian simulation
+          environments for the pendulum, cart-pole, and acrobot. We modeled wind as state-dependent
+          noise and integrated the dynamics using the stochastic Heun method. We compared how well
+          CT-SAC and IDA-PBC kept the pendulum and cart-pole upright during gusts. The pendulum
+          comparison also included PHAST’s Energy–Casimir controller.</li>
       </ul>
       <p class="plinks">
         <a href="https://github.com/liamearthman/windy-continuous-time-rl-envs">windy-continuous-time-rl-envs</a>
