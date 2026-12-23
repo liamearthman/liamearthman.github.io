@@ -22,7 +22,6 @@
     </nav>
   </div>
   <h1>Research</h1>
-  <p class="tagline">Past and present.</p>
 </header>
 
 <main>
@@ -36,21 +35,19 @@
         <span class="date">2026 – present</span>
       </div>
       <p class="sub">Oden Institute, UT Austin · with Dr. Chandrajit Bajaj</p>
-      <p>
-        I study how using the energy and dynamics of a physical system can improve learned controllers
-        under stochastic forcing.
       </p>
       <ul>
         <li><strong>Neural IDA-PBC for stochastic systems (current focus).</strong>
-          I'm extending neural energy-shaping control to stochastic port-Hamiltonian systems and investigating
+          I'm trying to extend neural energy-shaping control to stochastic port-Hamiltonian systems and investigating
           whether the Itô generator of the shaped energy can bound exit times and finite-horizon failure
           probabilities while accounting for diffusion and matching-equation error.</li>
         <li><strong>Control of Stochastic Dynamical Systems: CT-SAC vs Energy-Based Controllers:</strong>
-          We built pendulum, cart-pole, and acrobot environments with random wind gusts and used
-          the stochastic Heun method to integrate their dynamics.</li>
+        Comparison of energy-based controllers with continuous-Time reinforcement learning version of 
+        soft-actor-critic, on stochastic pendulum, cartpole, acrobot.
+        </li>
       </ul>
       <p class="plinks">
-        <a href="https://github.com/liamearthman/windy-continuous-time-rl-envs">windy-continuous-time-rl-envs</a>
+        <a href="https://github.com/liamearthman/windy-continuous-time-rl-envs">Github:windy-continuous-time-rl-envs</a>
         · <a href="https://liamearthman.github.io/windy-continuous-time-rl-envs/">Project site</a>
       </p>
     </div>
@@ -72,9 +69,9 @@
       </p>
       <figure>
         <img src="assets/img/multimuon.png" alt="NOvA Far Detector event display showing many parallel muon tracks in the x and y views" loading="lazy">
-        <figcaption>A multi-muon shower flagged by the clustering algorithm.</figcaption>
+        <figcaption>A multi-muon shower flagged by the clustering algorithm!</figcaption>
       </figure>
-      <p class="plinks"><a href="https://github.com/liamearthman/Multi-Muon-Analysis">Multi-Muon-Analysis</a></p>
+      <p class="plinks"><a href="https://github.com/liamearthman/Multi-Muon-Analysis">Github:Multi-Muon-Analysis</a></p>
     </div>
 
     <div class="entry">
@@ -86,8 +83,7 @@
       <p>
         Electrons lose energy through bremsstrahlung before they reach the detector. I benchmarked regression
         models for reconstructing their energies and helped select and validate a multilayer perceptron
-        now integrated into NOvASoft. I also developed an initial method to balance the training data
-        across discrete beam momentum settings.
+        now integrated into NOvASoft. 
       </p>
     </div>
 
